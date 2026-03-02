@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scratch - Login</title>
+    <style>
+        body{
+            font-family: sans-serif;
+        }
+
+        .navbar {
+            background-color: #f8f9fa;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 48px;
+        }
+
+        .navbar .brand {
+            color: #727e8c;
+            font-weight: 700;
+            font-size: 16px;
+        }
+
+        .navbar .nav-links {
+            font-size: 14px;
+        }
+
+        .navbar .nav-links a {
+            text-decoration: none;
+            margin-left: 16px;
+        }
+
+        .navbar .nav-links .signup {
+            color: #a2aab2;
+        }
+
+        .navbar .nav-links .login {
+            color: #4a545e;
+            font-weight: 600;
+        }
+
+        .main-content {
+            display: flex;
+            justify-content: center;
+            padding-top: 80px;
+        }
+
+        .login-form {
+            width: 100%;
+            max-width: 320px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            color: #6a737d;
+            font-size: 13px;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #d1d5da;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .form-group input:focus {
+            border-color: #6bb0ff;
+        }
+
+        .btn-submit {
+            width: 106%;
+            background-color: #6bb0ff;
+            color: #ffffff;
+            border: none;
+            padding: 12px;
+            border-radius: 4px;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            margin-top: 8px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="brand">Scratch</div>
+        <div class="nav-links">
+            <a href="#" class="signup">Signup</a>
+            <a href="#" class="login">Login</a>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <form class="login-form">
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" required>
+            </div>
+            <div><button type="submit" class="btn-submit">Login</button>
+        </form></div>
+    </div>
+
+</body>
+</html>

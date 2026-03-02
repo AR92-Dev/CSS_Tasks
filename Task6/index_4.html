@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .grid-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: 100px 300px 100px;
+  gap: 15px;
+  padding: 15px;
+  grid-template-areas: 
+    "head head"
+    "body side"
+    "foot foot";
+}
+.header  { grid-area: head; background-color: black; }
+.main    { grid-area: body; background-color: orange; }
+.sidebar { grid-area: side; background-color: green; }
+.footer  { grid-area: foot; background-color: blue; }
+    </style>
+    <title>Document</title>
+</head>
+<body>
+    <div class="grid-container">
+  <div class="header">
+
+  </div>
+   <div class="main"></div> 
+     <div class="sidebar"></div> 
+     <div class="footer"></div>
+     </div>
+</body>
+</html>

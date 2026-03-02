@@ -1,0 +1,81 @@
+
+        body {
+            background-color: #e4e6fb; 
+            font-family: sans-serif ;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .signup-card {
+            background-color: #8787b9;
+            width: 400px;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px 5px rgba(0, 0, 0, 0.15);
+            color: #ffffff;
+        }
+
+        .signup-card h2 {
+            text-align: center;
+            font-size: 28px;
+            font-weight: 500;
+            margin-bottom: 30px;
+        }
+        .name-row {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        input{
+            width: 100%;
+            padding: 14px 15px;
+            margin-bottom: 15px;
+            border: none;
+            border-radius: 5px;
+            font-size: 14px;
+            color: #333;
+        }
+        .terms-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 10px;
+            margin-bottom: 25px;
+            font-size: 13px;
+        }
+
+        .terms-container input[type="checkbox"] {
+            background-color: #fff;
+            margin: 0;
+            width: 15px;
+            height: 15px;
+            margin-right: 7px;
+        }
+        .submit-btn {
+            width: 100%;
+            padding: 14px;
+            background-color: #a49c95; 
+            color: #7a726b;
+            border: none;
+            border-radius: 30px;
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+        .footer-text {
+            text-align: center;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+        .footer-text a {
+            color: #ffffff;
+            text-decoration: none;
+            border-bottom: 1px solid #ffffff;
+            padding-bottom: 1px;
+            margin-left: 5px;
+        }
+
+        .copyright {
+            text-align: center;
+            font-size: 12px;
+        }

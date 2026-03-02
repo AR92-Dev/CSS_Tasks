@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Teal Gradient</title>
+    <style>
+       
+        
+
+        body, html {
+           
+            font-family: sans-serif;
+           
+            background: #67c9a7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login-card {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 480px;
+            padding: 50px 70px;
+            border-radius: 6px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        
+        .login-header {
+            text-align: center;
+            color: #128980; 
+            font-size: 28px;
+            font-weight: 400;
+            margin-bottom: 40px;
+        }
+
+        .input-group {
+            margin-bottom: 25px;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 16px;
+            border: 1px solid #d4d4d4; /* Light grey border */
+            border-radius: 2px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .input-group input::placeholder {
+            color: #888;
+        }
+        
+        .input-group input:focus {
+            border-color: #128980;
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: center;
+            margin-top: -10px;
+            margin-bottom: 35px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .button-container {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .sign-in-btn {
+            background-color: #128980;
+            color: #ffffff;
+            border: none;
+            padding: 12px 35px;
+            border-radius: 4px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+
+        .links-container {
+            text-align: center;
+            font-size: 14px;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .links-container a {
+            color: #128980;
+            text-decoration: none;
+        }
+
+    </style>
+</head>
+<body>
+
+    <main class="login-card">
+        <h2 class="login-header">Login</h2>
+        
+        <form>
+            <div class="input-group">
+                <input type="email" placeholder="Email" required>
+            </div>
+            
+            <div class="input-group">
+                <input type="password" placeholder="Password" id="password-input" required>
+            </div>
+            
+            <div class="checkbox-group">
+                <input type="checkbox" id="show-password">
+                <label for="show-password">Show Password</label>
+            </div>
+            
+            <div class="button-container">
+                <button type="submit" class="sign-in-btn">SIGN IN</button>
+            </div>
+        </form>
+        
+        <div class="links-container">
+            <div>Forgot <a href="#">Username / Password</a>?</div>
+            <div>Don't have an account? <a href="#">Sign up</a></div>
+        </div>
+    </main>
+
+</body>
+</html>
